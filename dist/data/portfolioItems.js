@@ -9,8 +9,8 @@ exports.default = [
     },
     {
         id: 9,
-        description: 'A project to showcase both front and backend skills, a WIP and not deployed yet.',
-        link: 'https://github.com/jaewebb/vending-machine-company',
+        description: 'A project to showcase both front and backend skills, a WIP.',
+        link: 'https://vending-machine-company-six.vercel.app/',
         name: 'A Vending Machine Company web app',
     },
     {
