@@ -4,7 +4,7 @@ exports.default = [
     {
         id: 1,
         title: 'Senior level skills',
-        description: 'These skills have been put to the test in my current role',
+        description: 'These skills have been put to the test in recent roles',
     },
     {
         id: 2,

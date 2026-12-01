@@ -39,13 +39,13 @@ exports.default = [
     },
     {
         id: 6,
-        name: 'HTML5',
+        name: 'HTML',
         link: '',
         typeId: 1,
     },
     {
         id: 7,
-        name: 'CSS3, Sass',
+        name: 'CSS, Sass',
         link: '',
         typeId: 1,
     },
@@ -116,6 +116,24 @@ exports.default = [
         typeId: 1,
     },
     {
+        id: 27,
+        name: 'PostgreSQL',
+        link: '',
+        typeId: 1,
+    },
+    {
+        id: 39,
+        name: 'MongoDB',
+        link: '',
+        typeId: 1,
+    },
+    {
+        id: 40,
+        name: 'Prisma',
+        link: '',
+        typeId: 1,
+    },
+    {
         id: 39,
         name: 'React Native, Expo',
         link: 'https://devdesign-expo.vercel.app/',
@@ -160,12 +178,6 @@ exports.default = [
     {
         id: 24,
         name: 'Procreate',
-        link: '',
-        typeId: 2,
-    },
-    {
-        id: 27,
-        name: 'Nuxt',
         link: '',
         typeId: 2,
     },
