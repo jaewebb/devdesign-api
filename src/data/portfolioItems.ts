@@ -6,7 +6,7 @@ export default [
     name: 'GitHub',
   },
   {
-    id: 9,
+    id: 7,
     description: 'A project to showcase both front and backend skills, a WIP.',
     link: 'https://vending-machine-company-six.vercel.app/',
     name: 'A Vending Machine Company web app',
@@ -37,18 +37,6 @@ export default [
   },
   {
     id: 6,
-    description: 'A sample dashboard',
-    link: 'https://portfolio-dashboard-jae.vercel.app/',
-    name: 'MakenBank',
-  },
-  {
-    id: 7,
-    description: 'A website for a fake salon',
-    link: 'https://mint-salon.vercel.app/',
-    name: 'Mint Salon',
-  },
-  {
-    id: 8,
     description: 'A pretend cat adoption site',
     link: 'https://kitty-city-demo.vercel.app/',
     name: 'Kitty City',
